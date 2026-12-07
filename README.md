@@ -24,6 +24,7 @@ They are free to use and adapt for teaching under [CC BY-NC-SA 4.0](https://crea
 | [Grouper](https://grouper.megan-warren.com) | A fast, fair classroom group generator: no-repeat memory, roles, a timer, and a one-tap projector view. |
 | [Wildcard](https://wildcard.megan-warren.com) | A random celebrity-interview ice-breaker. Guess the answer, and then see what the guest said. |
 | [Color Companion](https://color.megan-warren.com) | Upload a photo, and it names the markers from your own set to reach for. |
+| [Hello Paint](https://hellopaintart.com) | My paint by number shop, open on Etsy since 2025: send a photo, get a printable kit matched to the markers and pencils you already own. |
 | [Hello Paint brand kit](https://hellopaint.megan-warren.com) | A complete brand kit for a working Etsy shop: brand book, assets, and templates. |
 | [Ask the Turtle](https://www.asktheturtle.com) | A site built end to end for a Boston nonprofit fundraising consultancy. |
 

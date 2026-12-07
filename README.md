@@ -13,6 +13,8 @@ Four free interactive textbooks that run in a browser, with no account and no in
 | Calculus Derivatives | [derivatives.megan-warren.com](https://derivatives.megan-warren.com/) | [All derivatives topics](https://derivatives.megan-warren.com/topics/) |
 | Calculus Integrals | [integrals.megan-warren.com](https://integrals.megan-warren.com/) | [All integrals topics](https://integrals.megan-warren.com/topics/) |
 
+Look up one idea: [SOH CAH TOA](https://trigonometry.megan-warren.com/topics/soh-cah-toa/) · [Law of sines and law of cosines](https://trigonometry.megan-warren.com/topics/law-of-sines-and-the-law-of-cosines/) · [What is a derivative](https://derivatives.megan-warren.com/topics/what-is-a-derivative/) · [Chain rule](https://derivatives.megan-warren.com/topics/chain-rule/) · [Fundamental theorem of calculus](https://integrals.megan-warren.com/topics/fundamental-theorem-of-calculus/) · [Substitution](https://integrals.megan-warren.com/topics/substitution/) · [Bayes' rule](https://probability.megan-warren.com/topics/bayes-rule-and-the-law-of-total-probability/) · [Eigenvalues and eigenvectors](https://probability.megan-warren.com/topics/eigenvalues-and-eigenvectors/)
+
 All seven books, including three history companions, are at [books.megan-warren.com](https://books.megan-warren.com/).
 
 They are free to use and adapt for teaching under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
